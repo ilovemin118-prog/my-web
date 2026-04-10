@@ -272,7 +272,6 @@ html{scroll-behavior: smooth;}
     .hero-conter {
         display: grid;
         grid-template-rows:500px 5% 35% 1200px;
-        & .hero{border: 1px solid;}
         & .items1 {
             & .tet-hero{
                 & .tet-p{font-size: 1.2rem;}
