@@ -144,7 +144,7 @@ html{scroll-behavior: smooth;}
         width: 50%;
         background-position: center;
         background-repeat: no-repeat;
-        background-size: cover;
+        background-size: contain;
         & .TET {
             display: flex;
             flex-direction: column;
@@ -183,6 +183,7 @@ html{scroll-behavior: smooth;}
         height: 500px;
     }  
 }
+
 }
 .footer {
     width: 100%;
@@ -268,7 +269,7 @@ html{scroll-behavior: smooth;}
     & .icot {display: none;}
     & .logo {& .logo-tet{font-size: 1rem;}}
 } 
-.hero-conter {
+    .hero-conter {
         display: grid;
         grid-template-rows:500px 5% 35% 1200px;
         & .hero{border: 1px solid;}
@@ -286,51 +287,33 @@ html{scroll-behavior: smooth;}
         }
         & .items2 {
             display: grid;
-        grid-template-columns:repeat(2,1fr);
+            grid-template-columns:repeat(2,1fr);
         }
         & .items3 {
-        display: flex;
-        justify-content: space-between;
-        margin-top: 10%;
-        & .hero {
-        width: 50%;
+    margin-top: 10%;
+    & .hero {
+        width: 90%;
         & .TET {
-            display: flex;
-            flex-direction: column;
-            justify-content: end;
             width: 90%;
-            & .txt-p{font-size: 1.3rem;}
+            & .txt-p{font-size: 1rem;}
             & .font-txt{font-size: 2rem;}
-            & .ul-hero {
-                & .txt-li{font-size: 1.2rem;}
-                padding-left: 50px;
-                height: 100%;
-                display: flex;
-                flex-direction: column;
-                justify-content: space-around;
-            }
-        }
-        & .L-btn {
-            height: 130px;
-            width: 100px;
-            background:none;
-            border-radius: 10px;
-            transition: 300ms;
-            &:hover{background-color: rgba(0, 0, 0, 0.788); color: aliceblue;}
+            & .ul-hero {& .txt-li{font-size: 1.2rem;}}
         }
     }
+    display: flex;
+    justify-content: space-around;
     & .img-hero{
-        height: 350px;
+        height: 300px;
+        width: 70%;
+        background-image: url(img-hero/885b2dd46474298208cf5e60f7afa1b6.jpg);
     }
     & .tet-hero {
         display: flex;
         justify-content: center;
         height: 500px;
     }  
-    }
 }
-
-
+    }
     .box-N{
     left: -1000px;
     width: 100%;
@@ -399,11 +382,6 @@ html{scroll-behavior: smooth;}
     }
 }
 
-    .hero-conter {
-        
-                
-    }
-
     & .tet-hero {
         display: flex;
         justify-content: center;
@@ -414,10 +392,11 @@ html{scroll-behavior: smooth;}
     }
 
 }
+
 @media screen and (max-width:500px) {
     .hero-conter {
         display: grid;
-        grid-template-rows:500px 5% 50% 1200px;
+        grid-template-rows:500px 5% 35% 1200px;
         & .items1 {
             & .tet-hero{
                 & .tet-p{font-size: 1.1rem;}
@@ -430,13 +409,14 @@ html{scroll-behavior: smooth;}
                 }
             }
         }
-                & .items2 {
+        & .items2 {
             display: grid;
             grid-template-columns:repeat(1,1fr);
+            grid-template-rows: repeat(4,250px);
         }
     }
 }
-@media screen and (max-width:414px) { 
+@media screen and (max-width:430px) { 
 
     .hero-conter {
             & .items1 {
